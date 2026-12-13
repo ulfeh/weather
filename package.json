@@ -1,0 +1,14 @@
+{
+  "name": "xeneon-vader",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lokal väderpanel på svenska för Corsair XENEON EDGE",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
